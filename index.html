@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Literasia - Ebooks, Jurnal & Audiobooks</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>LITERASIA.</h1>
+        <nav>
+            <a href="#ebooks">Ebooks</a>
+            <a href="#jurnal">Jurnal/Artikel</a>
+            <a href="#audiobooks">Audiobooks</a> 
+            <a href="#about">Tentang</a> 
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <h2>Literasi Digital Tanpa Batas.</h2>
+            <p>Jelajahi Ebooks, Jurnal Ilmiah, dan Audiobooks dalam satu platform minimalis.</p>
+        </section>
+
+        <section id="ebooks" class="content-section">
+            <div class="section-header">
+                <h3>Ebooks Pilihan 📚</h3>
+                <input type="text" id="ebook-search" placeholder="Cari Ebook (Contoh: science)">
+            </div>
+            <div class="card-container" id="ebook-results">
+                <p class="loading-text">Memuat Ebook...</p>
+            </div>
+            <div class="load-more-container">
+                <button id="load-more-ebooks" class="btn-load-more" style="display:none;">Lihat Ebooks Lainnya</button>
+            </div>
+        </section>
+
+        <section id="jurnal" class="content-section">
+            <div class="section-header">
+                <h3>Jurnal & Artikel Ilmiah 🔬</h3>
+                <input type="text" id="jurnal-search" placeholder="Cari Jurnal (Contoh: Artificial Intelligence)">
+            </div>
+            <div class="card-container" id="jurnal-results">
+                 <p class="loading-text">Memuat Jurnal...</p>
+            </div>
+            <div class="load-more-container">
+                <button class="btn-load-more" id="load-more-jurnal" style="display: none;">Lihat Jurnal Lainnya</button>
+            </div>
+        </section>
+
+        <section id="audiobooks" class="content-section">
+            <div class="section-header">
+                <h3>Koleksi Audiobooks 🎧</h3>
+                <input type="text" id="audio-search" placeholder="Cari Audiobooks (Contoh: fiction)">
+            </div>
+            <div class="card-container" id="audio-results">
+                 <p class="loading-text">Memuat Audiobooks...</p>
+            </div>
+            <div class="load-more-container">
+                <button class="btn-load-more" id="load-more-audio" style="display: none;">Lihat Audio Lainnya</button>
+            </div>
+        </section>
+
+        <section id="about" class="content-section about-section">
+            <h2>Tentang Literasia</h2>
+            <p>Literasia adalah platform kurasi digital untuk memudahkan akses ke berbagai sumber literasi: Ebooks, Jurnal Ilmiah, dan Audiobooks. Data diakses secara real-time dari API publik terkemuka, yaitu Open Library (untuk Ebooks & Audiobooks) dan Semantic Scholar (untuk Jurnal Ilmiah).</p>
+            <h4>Sumber Data (API):</h4>
+            <ul>
+                <li>Ebooks & Audiobooks: <a href="https://openlibrary.org/developers/api" target="_blank">Open Library API</a></li>
+                <li>Jurnal Ilmiah: <a href="https://api.semanticscholar.org/" target="_blank">Semantic Scholar API</a></li>
+            </ul>
+            <p>Website ini didesain dengan filosofi minimalis dan fungsionalitas tinggi, terinspirasi dari gaya desain modern.</p>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Literasia. Data oleh Open Library dan Semantic Scholar.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
